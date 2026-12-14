@@ -71,7 +71,7 @@ pub const BOOT_CPU: &str = concat!(
     ",-avx512bw,-avx512vl,-avx512vbmi,-avx512vbmi2,-avx512vnni",
     ",-avx512bitalg,-avx512-vpopcntdq,-avx512-vp2intersect",
     ",-avx512-bf16,-avx512-fp16,-avx512-4vnniw,-avx512-4fmaps",
-    ",-pku,-amx-tile",
+    ",-pku,-amx-tile,-mpx",
 );
 
 #[cfg(test)]
